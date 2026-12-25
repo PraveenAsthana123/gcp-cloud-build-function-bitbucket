@@ -19,6 +19,26 @@
 | Install + build (this audit) | INSTALL OK, no build script |
 | Tailwind in dependencies | no |
 
+## Technology stack
+
+- **@google-cloud/pubsub** ^0.18.0: NOT DOCUMENTED
+- **axios** 0.19.0: NOT DOCUMENTED
+
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
+
+## Architecture
+
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
+
+### Request flow
+
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
+```
+
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
 ## Run it
 
 ```bash
@@ -40,26 +60,6 @@ Environment variable names read by the code (copy `.env.example`, fill values yo
 ## API routes
 
 None found.
-
-## Technology stack
-
-- **@google-cloud/pubsub** ^0.18.0: NOT DOCUMENTED
-- **axios** 0.19.0: NOT DOCUMENTED
-
-Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
-
-## Architecture
-
-Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
-
-### Request flow
-
-```mermaid
-flowchart LR
-  B[Browser] --> P[Next.js page] --> R[API route]
-```
-
-More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
 
 ## Known gaps
 

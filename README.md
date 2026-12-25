@@ -1,24 +1,72 @@
-# Cloud Build Status to Bitbucket
+# gcp-cloud-build-bitbucket
 
-![picture](img/gcp-logo.png)
-![picture](img/bitbucket-logo.png)
+> Sends build status of a commit from GCP Cloud Build to Bitbucket.
 
-## Keywords
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
 
-Google Cloud Platform (GCP),
-Cloud Build, Pub/Sub, Cloud Functions, Bitbucket
+## At a glance
 
-## Description
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | none detected |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | NO TESTS FOUND |
+| CI workflow | no |
+| Dockerfile | no |
+| Lockfile | yes |
+| Install + build (this audit) | INSTALL OK, no build script |
+| Tailwind in dependencies | no |
 
-This Code should be used as a GCP Cloud Function,<br>
-which is triggered by the Pub/Sub (topic *cloud-builds*).<br>
-When ever Cloud Build runs, the status will be pushed to Bitbucket.
+## Run it
 
-## Setup
+```bash
+npm ci
+npm run test   # echo "Error: no test specified" && exit 1
+```
 
-* Setup a GCP Cloud Build Trigger for your Bitbucket repository
-* Create a GCP Cloud Functions Function
-  * Set the Pub/Sub topic **cloud-builds** as trigger
-  * Set **Node.js 8** as runtime
-  * Set **Function to execute** to **processPubSubMessage**
-  * Define the **BITBUCKET_TOKEN** environment variable (under *More*)
+Default URL: NOT DOCUMENTED (no -p in scripts)
+
+## Configuration
+
+Environment variable names read by the code (copy `.env.example`, fill values yourself; never commit secrets):
+
+- `BITBUCKET_TOKEN`
+
+## Pages
+
+
+## API routes
+
+None found.
+
+## Technology stack
+
+- **@google-cloud/pubsub** ^0.18.0: NOT DOCUMENTED
+- **axios** 0.19.0: NOT DOCUMENTED
+
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
+
+## Architecture
+
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
+
+### Request flow
+
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
+```
+
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
+## Known gaps
+
+- No tests found.
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
+
+## License
+
+Private repository. No licence granted.
